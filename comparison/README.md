@@ -82,6 +82,8 @@ With V-Sync Godot waits for the next step of the display, here every third one. 
 
 ## What the comparison does not say
 
+* Godot is unchanged here, so it is without the two changes that [led to this renderer](../README.md#why-it-exists).
+* Memory traffic and power were not measured here, only time. The numbers for those are from a game.
 * This is one kind of scene: many skinned characters, little else. Godot is an engine for whole games and does a lot this
   renderer cannot.
 * Godot draws every skinned character on its own. One can get around its skeletons, with animations baked into textures and a
