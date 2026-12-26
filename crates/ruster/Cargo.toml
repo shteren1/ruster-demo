@@ -1,0 +1,18 @@
+[package]
+name = "ruster"
+description = "A small renderer for large animated crowds, from OpenGL ES 3.0 phones to desktop Vulkan."
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+bytemuck.workspace = true
+fontdue.workspace = true
+glam.workspace = true
+gltf.workspace = true
+log.workspace = true
+meshopt.workspace = true
+png.workspace = true
+rayon.workspace = true
+wgpu.workspace = true
