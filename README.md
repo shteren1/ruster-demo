@@ -77,9 +77,11 @@ We offered both changes to Godot on 16 December 2026. [One](https://github.com/g
 by Lukas Anda, draws the tone mapping and the interface in one pass and does not store what nobody reads. The
 [other](https://github.com/godotengine/godot/pull/126557) keeps the shadows of things that do not move. Both were closed the same
 day: they were written with AI, which Godot does not accept, and it does not take large changes from new contributors. Those are the
-project's rules, and the technique was not discussed. But it meant keeping an engine of our own either way, and so we began to
-write one for exactly this. Ruster came out of that. This repository is a small renderer written anew on the same ideas, not the
-engine of the game.
+project's rules, and the technique was not discussed. But it meant keeping an engine of our own either way, so why not one made
+for exactly this.
+
+**Lukas Anda wrote the first version of that engine, Ruster**, and we have refined it since. This repository is a small renderer
+written anew on the same ideas, not the engine of the game.
 
 ## How it works
 
