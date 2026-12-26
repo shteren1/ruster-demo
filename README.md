@@ -9,6 +9,8 @@ the same shaders. There is no compute shader and no storage buffer in it, becaus
 
 ## Try it
 
+There are builds for Windows and Android under [Releases](../../releases). Or, with Rust installed:
+
 ```
 cargo run --release -p crowd-demo
 ```
@@ -84,3 +86,8 @@ These are whole frames that are not shown in a window, but for the last sentence
 
 It is not a game engine: no editor, no physics, no sound, no scene files. It draws opaque characters with one texture each,
 one sun with a shadow, and up to eight lamps.
+
+## Licence
+
+The code is under the [MIT licence](LICENSE-MIT) or the [Apache licence 2.0](LICENSE-APACHE), whichever you prefer. The models
+and the font have their own, see [ASSETS.md](ASSETS.md).

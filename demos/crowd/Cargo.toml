@@ -3,6 +3,7 @@ name = "crowd-demo"
 description = "Two armies in an arena: how many animated characters can this device draw?"
 version.workspace = true
 edition.workspace = true
+license.workspace = true
 publish.workspace = true
 
 [lib]
